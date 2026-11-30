@@ -184,6 +184,7 @@
 | [FastGPT](https://github.com/labring/FastGPT) | 中文知识库 + Agent |
 | [MaxKB](https://github.com/1Panel-dev/MaxKB) | 中文知识库问答系统 |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | 全栈 AI 应用 |
+| [Agent Barn](https://github.com/aai-labs/agent-barn) | 开源（Apache-2.0）AI Agent 控制平面，在自有 Kubernetes 上用 Helm 运行 Hermes、OpenClaw 等 Agent 运行时，记录每次对话、工具调用、日志和成本 |
 
 ---
 
