@@ -72,6 +72,7 @@
 - [MCP 规范](https://modelcontextprotocol.io/) — 官方协议文档
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) — Python 实现
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) — TypeScript 实现
+- [ReMynd](https://remyndai.com) — macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### 热门 MCP Server
 
