@@ -83,6 +83,7 @@
 | [mcp-server-postgres](https://github.com/modelcontextprotocol/servers) | 数据库查询 |
 | [mcp-server-fetch](https://github.com/modelcontextprotocol/servers) | HTTP 请求 |
 | [WebMCP](https://github.com/anomalyco/webmcp) | 通用浏览器 MCP 标准 |
+| [Altworthy MCP](https://github.com/robertkeus/altworthy-mcp) | 比较大型科技公司旗下服务的替代方案，查看运营方、价格、许可方式及信息来源 |
 
 ### MCP 聚合平台
 - [MCP Market](https://mcp.so/) — MCP Server 应用商店
